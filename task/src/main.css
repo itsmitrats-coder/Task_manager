@@ -1,0 +1,138 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #0a0f1f;
+  color: white;
+}
+.app-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #b06bff, #61eaff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.nav-buttons button {
+  margin-right: 12px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #1c2438;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.nav-buttons button:hover {
+  background-color: #283150;
+}
+.login-box {
+  background: #10182c;
+  padding: 25px;
+  border-radius: 14px;
+  margin-top: 40px;
+  box-shadow: 0 0 20px rgba(98, 0, 255, 0.15);
+}
+
+.login-title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 10px;
+  width: 80%;
+  border-radius: 8px;
+  border: 1px solid #2f3754;
+  margin-right: 8px;
+  background-color: #0d1424;
+  color: white;
+}
+
+.login-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #6c4bff;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.login-btn:hover {
+  background: #7d5fff;
+}
+.decor-card {
+  margin-top: 40px;
+  background: linear-gradient(135deg, #6543ff30, #12d7ff20);
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #ffffff15;
+}
+
+.decor-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.decor-number {
+  font-size: 40px;
+  font-weight: 800;
+  margin: 10px 0;
+}
+.task-item {
+  background: #11192d;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-item button {
+  padding: 8px 16px;
+  background: #7459ff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.task-item button:hover {
+  background: #846dff;
+}
+
+.task-item.done {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+.create-input {
+  width: 100%;
+  margin-bottom: 15px;
+}
+.analytics-box {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.analytics-card {
+  flex: 1;
+  padding: 20px;
+  background: #1a2238;
+  border-radius: 14px;
+  text-align: center;
+}
